@@ -2,11 +2,18 @@
   "menu_title": "IMMORTAL KING MOD",
   "systems": [
     {
-      "name": "VOLTEX DELUXE",
+      "name": "ECLIPSE MOD",
       "status": "ONLINE",
       "lib_name": "lib1.so",
       "download_url": "https://github.com/Niuniu143/Yueyue/raw/refs/heads/main/lib1.so",
-      "game_activity": "com.tencent.tmgp.cod.CODMainActivity"       
+      "game_activity": "com.tencent.tmgp.cod.CODMainActivity"     
+    },
+    {
+      "name": "VHEXE MOD",
+      "status": "ONLINE",
+      "lib_name": "lib2.so",
+      "download_url": "https://github.com/Niuniu143/Yueyue/raw/refs/heads/main/lib2.so",
+      "game_activity": "com.tencent.tmgp.cod.CODMainActivity"  
     },
     {
       "name": "HUMPHREY PREMIUM MOD",
